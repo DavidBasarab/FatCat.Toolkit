@@ -44,18 +44,18 @@
 		<None Include="..\..\README.md" Pack="true" PackagePath="\" />
 	</ItemGroup>
 	<ItemGroup>
-		<PackageReference Include="Autofac" Version="9.3.4" />
+		<PackageReference Include="Autofac" Version="9.3.5" />
 		<PackageReference Include="CSharpVitamins.ShortGuid" Version="2.0.0" />
 		<PackageReference Include="FakeItEasy" Version="9.0.1" />
 		<PackageReference Include="fasterflect" Version="3.0.0" />
 		<PackageReference Include="FatCat.Fakes" Version="1.0.33" />
 		<PackageReference Include="FatCat.Testing" Version="1.0.8" />
 		<PackageReference Include="Humanizer.Core" Version="3.0.10" />
-		<PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.1" />
 		<PackageReference Include="MongoDB.Driver" Version="3.14.1" />
 		<PackageReference Include="MongoDB.Driver.Core.Extensions.DiagnosticSources" Version="3.0.0" />
-		<PackageReference Include="System.IO.Abstractions" Version="23.1.0" />
-		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.0" />
+		<PackageReference Include="System.IO.Abstractions" Version="23.1.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
 	</ItemGroup>
 	<PropertyGroup>
 		<DisableImplicitSystemNetHttpPackage>true</DisableImplicitSystemNetHttpPackage>
